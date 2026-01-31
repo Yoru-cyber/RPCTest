@@ -1,0 +1,5 @@
+active_context: Megalabs Odoo 19
+contexts:
+  Dr Mota: https://manuelmota.bestclinic.io/api/v1/appointments
+  Megalabs Odoo 19: http://localhost:10019
+valid_token: null
